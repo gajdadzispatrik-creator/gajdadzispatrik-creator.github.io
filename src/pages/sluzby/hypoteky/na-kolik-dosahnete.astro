@@ -146,6 +146,10 @@ const config = { screens: screens.map(({ id, kind, options }) => ({ id, kind, op
           <div class="nkd-intro__actions">
             <button class="nkd-cta" type="button" data-start>Začít</button>
           </div>
+          <p class="nkd-meta">
+            Jak banky počítají, kolik vám půjčí, vysvětluji v&nbsp;článku
+            <a href="/clanky/na-jakou-hypoteku-dosahnu">Na jakou hypotéku dosáhnu?</a>
+          </p>
           <noscript>
             <p class="nkd-meta">
               Dotazník potřebuje zapnutý JavaScript. Zavolejte mi na&nbsp;<a href="tel:+420775217721">+420&nbsp;775&nbsp;217&nbsp;721</a>.
@@ -706,6 +710,21 @@ const config = { screens: screens.map(({ id, kind, options }) => ({ id, kind, op
     font-size: 16px;
     line-height: 1.6;
     color: var(--text-muted);
+  }
+
+  /* Odkaz v textu na článek (zadání 3. 12. 2026, interní odkazy): jako odkazy v textu článků. */
+  .nkd-meta a {
+    color: var(--navy);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--emerald);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    transition: color var(--duration-hover) var(--ease-out);
+  }
+
+  .nkd-meta a:hover {
+    color: var(--emerald-hover);
   }
 
   .nkd-intro__actions {

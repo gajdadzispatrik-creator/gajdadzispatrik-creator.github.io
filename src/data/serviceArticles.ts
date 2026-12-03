@@ -25,8 +25,8 @@ interface ServiceArticlesConfig {
 export const SERVICE_ARTICLES: Record<ServiceKey, ServiceArticlesConfig> = {
   hypoteky: {
     category: 'Hypotéky a bydlení',
-    // na kolik dosáhnu → jak vybrat (sazba nestačí) → refinancování
-    priority: ['na-jakou-hypoteku-dosahnu', 'nejnizsi-sazba-hypoteky-neni-nejlevnejsi', 'refinancovani-hypoteky'],
+    // konec fixace (nejsilnější článek, zadání 3. 12. 2026) → na kolik dosáhnu → mimořádná splátka
+    priority: ['konci-vam-fixace-hypoteky', 'na-jakou-hypoteku-dosahnu', 'mimoradna-splatka-hypoteky'],
   },
   pojisteni: {
     category: 'Pojištění',

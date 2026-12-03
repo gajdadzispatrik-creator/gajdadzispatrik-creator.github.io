@@ -259,6 +259,8 @@ const fixation = [
           <div class="rec-chapter__support-col" data-reveal>
             <p class="rec-support__text">
               Nabídka vaší banky často není to nejlepší, co můžete dostat. Stojí za&nbsp;to ji porovnat.
+              <a href="/clanky/konci-vam-fixace-hypoteky">Jak refixace probíhá krok za&nbsp;krokem</a> a&nbsp;jaké lhůty platí,
+              popisuji v&nbsp;samostatném článku.
             </p>
           </div>
         </div>
@@ -1026,6 +1028,21 @@ const fixation = [
 
   .rec-h2--std {
     font-size: 30px;
+  }
+
+  /* Odkaz v textu na článek (zadání 3. 12. 2026, interní odkazy): jako odkazy v textu článků. */
+  .rec-support__text a {
+    color: var(--navy);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--emerald);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    transition: color var(--duration-hover) var(--ease-out);
+  }
+
+  .rec-support__text a:hover {
+    color: var(--emerald-hover);
   }
 
   .rec-support__text {
